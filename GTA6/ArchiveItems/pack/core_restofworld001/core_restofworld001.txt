@@ -1,0 +1,36 @@
+# GTA6-StringsDatabase by OpenVI-CE | file names | pack/core_restofworld001/core_restofworld001
+# Source: OpenVI-CE  https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+# (c) 2026 OpenVI-CE. All rights reserved. Credit OpenVI-CE when using this data. Do not remove this notice.
+ambient@iteminteraction@scenarios@lean@rail@front@take@powder@righthand@storyped@female
+ambient@iteminteraction@scenarios@lean@rail@front@take@powder@righthand@storyped@male
+ambient@iteminteraction@scenarios@sit@barstool@atbar@take@powder@righthand@storyped@female
+ambient@iteminteraction@scenarios@sit@barstool@atbar@take@powder@righthand@storyped@male
+ambient@iteminteraction@scenarios@sit@bench@noback@take@powder@righthand@storyped@female
+ambient@iteminteraction@scenarios@sit@bench@noback@take@powder@righthand@storyped@male
+ambient@iteminteraction@scenarios@sit@bench@take@powder@lefthand@storyped@female
+ambient@iteminteraction@scenarios@sit@bench@take@powder@lefthand@storyped@male
+ambient@iteminteraction@scenarios@sit@bench@take@powder@righthand@storyped@female
+ambient@iteminteraction@scenarios@sit@bench@take@powder@righthand@storyped@male
+ambient@iteminteraction@scenarios@sit@chair@attable@handsontable@take@powder@righthand@storyped@female
+ambient@iteminteraction@scenarios@sit@chair@attable@handsontable@take@powder@righthand@storyped@male
+ambient@iteminteraction@take@powder@female@quick@2h
+ambient@iteminteraction@take@powder@female@quick@lh
+ambient@iteminteraction@take@powder@female@quick@rh
+ambient@iteminteraction@take@powder@female@quick@rifle@lh
+ambient@iteminteraction@take@powder@female@quick@rifle@rh
+ambient@iteminteraction@take@powder@female@slow@0h
+ambient@iteminteraction@take@powder@female@slow@2h
+ambient@iteminteraction@take@powder@female@slow@lh
+ambient@iteminteraction@take@powder@female@slow@rh
+ambient@iteminteraction@take@powder@male@slow@2h
+ambient@iteminteraction@take@powder@male@slow@rh
+anim/ingame/ambient/clip_ItemInteraction
+anim/iteminteraction/ambient/clip_ItemInteraction
+changesets/ccs_core_restofworld001_ingame_animation.meta
+changesets/ccs_core_restofworld001_ttdb.meta
+changesets/ccs_core_restofworld836_ttdb.meta
+content.xml
+openvi-ce/core_restofworld001/gta6-stringsdatabase_by_openvi-ce
+setup2.xml
+ttdb/globalduplicates.ztdup
+x64/openvi-ce/core_restofworld001.openvi-ce

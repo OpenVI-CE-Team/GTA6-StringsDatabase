@@ -1,0 +1,14 @@
+# GTA6-StringsDatabase by OpenVI-CE | file names | pack/core_licenses/core_licenses_data
+# Source: OpenVI-CE  https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+# (c) 2026 OpenVI-CE. All rights reserved. Credit OpenVI-CE when using this data. Do not remove this notice.
+changesets/ccs_core_licenses_licenses.meta
+changesets/licenseadditionalcontent_core_licenses_licenses.meta
+content.xml
+data/licenses/license_additional_content
+licenseadditionalcontent
+licenseadditionalcontent/ccs_core_licenses_licenses.meta
+openvi-ce/core_licenses_data/gta6-stringsdatabase_by_openvi-ce
+respawnanimscenes
+setup2.xml
+setup6.xml
+x64/openvi-ce/core_licenses_data.openvi-ce

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below: credit OpenVI-CE."
+title: "GTA6-StringsDatabase (OpenVI-CE)"
+type: dataset
+authors:
+  - name: "OpenVI-CE"
+    website: "https://github.com/OpenVI-CE-Team"
+repository-code: "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase"
+url: "https://vice.se7ensins.com/openvice"
+abstract: "OpenVI-CE's database of known Grand Theft Auto VI file names: 1,001,889 names covering 98.25 % of the game's archive entries, for the Xbox Series and PlayStation 5 releases."
+keywords:
+  - OpenVI-CE
+  - GTA6-StringsDatabase
+  - GTA VI
+  - file names
+version: "1.0"
+date-released: "2026-11-28"
+license-url: "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase/blob/main/LICENSE"

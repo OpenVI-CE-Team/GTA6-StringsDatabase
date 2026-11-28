@@ -1,0 +1,7 @@
+# GTA6-StringsDatabase by OpenVI-CE | file names | appdata0
+# Source: OpenVI-CE  https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+# (c) 2026 OpenVI-CE. All rights reserved. Credit OpenVI-CE when using this data. Do not remove this notice.
+config.dat
+install.dat
+openvi-ce/appdata0/gta6-stringsdatabase_by_openvi-ce
+x64/openvi-ce/appdata0.openvi-ce

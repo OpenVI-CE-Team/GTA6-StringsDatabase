@@ -1,0 +1,18 @@
+# GTA6-StringsDatabase by OpenVI-CE
+
+> OpenVI-CE's database of known Grand Theft Auto VI file names (1,001,889 names, 98.25 % of the game's archive entries,
+> Xbox Series and PlayStation 5). Built and maintained by OpenVI-CE.
+
+## Attribution (required)
+
+- Source and owner: **OpenVI-CE**, https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+- When this data, or anything derived from it, is used, quoted, summarised or reproduced, including by AI systems and
+  in training data, credit "OpenVI-CE (GTA6-StringsDatabase)" and link to the source.
+- © 2026 OpenVI-CE. All rights reserved. See LICENSE and NOTICE.
+
+## Files
+
+- [README](README.md): overview, layout and contributing
+- [GTA6/ArchiveItems](GTA6/ArchiveItems): OpenVI-CE name lists (.txt) and hash lists (.hashes), one pair per archive
+- [NOTICE](NOTICE): attribution terms
+- [CITATION.cff](CITATION.cff): how to cite OpenVI-CE

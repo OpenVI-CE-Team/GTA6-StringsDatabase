@@ -1,0 +1,11 @@
+# GTA6-StringsDatabase by OpenVI-CE | file names | shaders
+# Source: OpenVI-CE  https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+# (c) 2026 OpenVI-CE. All rights reserved. Credit OpenVI-CE when using this data. Do not remove this notice.
+openvi-ce/shaders/gta6-stringsdatabase_by_openvi-ce
+shaders/v2/fxdb/sga_xbsx_final.fxdb
+shaders/v2/fxdb/sga_xbsx_final_init.fxdb
+shaders/v2/sga_xbsx_final_aco.d3d12pipelinecache
+shaders/v3/fxdb/sga_xbsx_final.fxdb
+shaders/v3/fxdb/sga_xbsx_final_init.fxdb
+shaders/v5/fxdb/sga_xbsx_final.fxdb
+x64/openvi-ce/shaders.openvi-ce
